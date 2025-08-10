@@ -1,0 +1,45 @@
+from random import choice
+
+import random
+while True:
+    choice = input("Roll the dice? (y/n): ").lower()
+    if choice == "y":
+        roll1 = random.randint(1, 6)
+        roll2 = random.randint(1, 6)
+        print(f'({roll1}, {roll2})')
+    elif choice == "n":
+        print("Goodbye")
+        break
+    else:
+        print("Sorry, I didn't understand that.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
